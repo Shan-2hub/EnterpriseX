@@ -1,0 +1,1 @@
+EnterpriseX Reporting CORS patch. Extract this ZIP into the EnterpriseX project root, replacing analytics/app/main.py. Then run: docker compose up -d --build analytics. This does not modify the database or volumes.
